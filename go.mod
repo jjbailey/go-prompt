@@ -1,12 +1,12 @@
 module github.com/jjbailey/go-prompt
 
-go 1.27.2
+go 1.27.5
 
 require (
 	github.com/mattn/go-colorable v0.1.16
-	github.com/mattn/go-runewidth v0.0.31
+	github.com/mattn/go-runewidth v0.0.33
 	github.com/mattn/go-tty v0.0.8
-	golang.org/x/sys v0.49.0
+	golang.org/x/sys v0.51.0
 )
 
 require (
